@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; font-synthesis: none; text-rendering: optimizeLegibility; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+.btn-primary { @apply inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-violet-700; }
+.btn-secondary { @apply inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition hover:bg-slate-50; }
+.btn-danger { @apply inline-flex items-center justify-center rounded-xl border border-red-200 bg-red-50 px-4 py-2.5 text-sm font-bold text-red-700 hover:bg-red-100; }
+.btn-light { @apply inline-flex items-center gap-3 rounded-xl bg-white px-5 py-3 text-sm font-bold text-ink transition hover:bg-violet-100; }
+.field { @apply mt-2 w-full rounded-xl border border-slate-200 bg-white px-3 py-3 text-sm outline-none transition focus:border-accent focus:ring-4 focus:ring-violet-100; }
+.field-label { @apply mt-5 block text-sm font-semibold text-slate-700; }
+.eyebrow { @apply text-xs font-bold tracking-[.2em] text-accent; }
+.page-title { @apply mt-2 text-3xl font-black tracking-tight sm:text-4xl; }
+.shadow-card { box-shadow: 0 8px 30px rgba(25, 30, 50, .055); }
+.shadow-soft { box-shadow: 0 20px 70px rgba(25, 30, 50, .12); }
+.status { @apply rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider; }
+.status.confirmed { @apply bg-emerald-50 text-emerald-700; }
+.status.cancelled { @apply bg-slate-100 text-slate-500; }
+.hero-orb { @apply absolute rounded-full blur-3xl; }
+.orb-one { width: 360px; height: 360px; right: 12%; top: -220px; background: rgba(118,87,246,.45); }
+.orb-two { width: 300px; height: 300px; right: -100px; bottom: -230px; background: rgba(14,165,233,.25); }
